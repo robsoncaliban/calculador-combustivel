@@ -3,16 +3,19 @@ package com.robsoncaliban.primeiroprojeto.ui
 import android.content.Intent
 import android.os.Bundle
 import android.view.View
+import android.widget.Toast
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import com.robsoncaliban.primeiroprojeto.R
+import com.robsoncaliban.primeiroprojeto.data.UserDbHelper
 import com.robsoncaliban.primeiroprojeto.databinding.ActivityHomeBinding
 
 class HomeActivity : AppCompatActivity(), View.OnClickListener {
 
     private lateinit var binding: ActivityHomeBinding
+    private lateinit var userDbHelper: UserDbHelper
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -25,11 +28,19 @@ class HomeActivity : AppCompatActivity(), View.OnClickListener {
             insets
         }
 
+        userDbHelper = UserDbHelper(this)
         binding.buttonEntrar.setOnClickListener(this)
     }
 
     override fun onClick(v: View?) {
-        val intent: Intent = Intent(this, MainActivity::class.java)
-        startActivity(intent)
+        val userName = binding.edittextNomeUsuarioHome.text.toString()
+        if (userName.isNotEmpty()) {
+            val userId = userDbHelper.insertUser(userName)
+            val intent = Intent(this, MainActivity::class.java)
+            intent.putExtra("USER_ID", userId)
+            startActivity(intent)
+        } else {
+            Toast.makeText(this, "Por favor, insira seu nome", Toast.LENGTH_SHORT).show()
+        }
     }
 }

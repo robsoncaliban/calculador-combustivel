@@ -25,7 +25,16 @@
         android:textSize="50sp"
         android:gravity="center"
         android:textStyle="bold"
-        android:layout_marginBottom="150dp"/>
+        android:layout_marginBottom="50dp"/>
+
+    <EditText
+        android:id="@+id/edittext_nome_usuario_home"
+        style="@style/InputEditTextStyle"
+        android:background="@color/white"
+        android:hint="Insira seu nome"
+        android:importantForAutofill="no"
+        android:inputType="text"
+        android:paddingVertical="15dp" />
 
     <Button
         android:id="@+id/button_entrar"
@@ -34,6 +43,7 @@
         android:gravity="center"
         android:text="@string/entrar"
         android:backgroundTint="@color/green"
-        android:textSize="25sp" />
+        android:textSize="25sp"
+        android:layout_marginTop="100dp"/>
 
 </LinearLayout>
