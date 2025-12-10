@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">PrimeiroProjeto</string>
+    <string name="botao_calcular_ida">Calcular ida</string>
+    <string name="botao_calcular_ida_volta">Calcular ida/volta</string>
+    <string name="bem_vindo">Bem vindo!</string>
+    <string name="informe_os_dados_error">Informe os dados!</string>
+    <string name="valor_da_gasolina_em_reais">Valor da gasolina em reais</string>
+    <string name="consumo_do_carro_em_litros">Consumo do carro em Litros</string>
+    <string name="distancia_em_km">Distância em km</string>
+    <string name="calcule_o_gasto_de_combustivel">Calcule o gasto de combustível</string>
+    <string name="calculo_de_combustivel">Cálculo de Combustível</string>
+    <string name="entrar">Entrar</string>
+    <string name="resultado">Resultado</string>
+    <string name="texto_indefinido">N/A</string>
+    <string name="custo_total">Custo total</string>
+    <string name="quantidade_de_gasolina">Quantidade de gasolina</string>
+</resources>
