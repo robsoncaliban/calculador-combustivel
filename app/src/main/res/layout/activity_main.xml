@@ -8,33 +8,55 @@
     android:orientation="vertical"
     tools:context=".ui.MainActivity">
 
+
+
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:orientation="horizontal"
         android:background="@color/blue"
-        android:padding="20dp"
+        android:orientation="vertical"
+        android:paddingBottom="20dp"
         android:layout_marginBottom="15dp"
+        android:paddingHorizontal="10dp"
         >
-        
-        <ImageView
-            android:layout_width="40dp"
-            android:layout_height="match_parent"
-            android:layout_marginEnd="10dp"
-            android:src="@drawable/ic_posto_gasolina"
-            />
-        
+
         <TextView
-            android:layout_width="wrap_content"
+            android:id="@+id/textview_user_name"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
+            android:gravity="end"
+            android:padding="10dp"
             android:textColor="@color/white"
-            android:text="@string/calculo_de_combustivel"
-            android:textSize="26sp"
-            android:layout_gravity="bottom"
-            android:textStyle="bold" />
-        
+            android:textSize="19sp"
+            tools:text="Olá, [Usuario]" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/blue"
+            android:orientation="horizontal"
+            >
+
+            <ImageView
+                android:layout_width="40dp"
+                android:layout_height="match_parent"
+                android:layout_marginEnd="10dp"
+                android:src="@drawable/ic_posto_gasolina"
+                />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/white"
+                android:text="@string/calculo_de_combustivel"
+                android:textSize="26sp"
+                android:layout_gravity="bottom"
+                android:textStyle="bold" />
+        </LinearLayout>
+
     </LinearLayout>
-    
+
+
 
     <EditText
         android:id="@+id/edittext_dintancia"
@@ -86,6 +108,24 @@
             android:textSize="15sp" />
 
     </LinearLayout>
+
+    <Button
+        android:id="@+id/button_salvar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/salvar_viagem"
+        android:backgroundTint="@color/blue"
+        android:textColor="@color/white"
+        android:layout_marginHorizontal="10dp"/>
+
+    <Button
+        android:id="@+id/button_viagens_salvas"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="10dp"
+        android:backgroundTint="@color/blue02"
+        android:text="@string/viagens_salvas"
+        android:textColor="@color/white" />
 
     <TextView
         android:layout_width="wrap_content"
@@ -149,7 +189,6 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:gravity="center"
-                android:layout_gravity="top"
                 android:textSize="15sp"
                 android:textStyle="bold"
                 android:text="@string/custo_total"

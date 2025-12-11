@@ -14,4 +14,6 @@
     <string name="texto_indefinido">N/A</string>
     <string name="custo_total">Custo total</string>
     <string name="quantidade_de_gasolina">Quantidade de gasolina</string>
+    <string name="salvar_viagem">Salvar Viagem</string>
+    <string name="viagens_salvas">Viagens Salvas</string>
 </resources>

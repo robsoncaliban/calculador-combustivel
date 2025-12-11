@@ -1,0 +1,27 @@
+package com.robsoncaliban.primeiroprojeto.data
+
+import android.content.Context
+import androidx.datastore.preferences.core.booleanPreferencesKey
+import androidx.datastore.preferences.core.edit
+import androidx.datastore.preferences.core.stringPreferencesKey
+import androidx.datastore.preferences.preferencesDataStore
+import kotlinx.coroutines.flow.map
+
+val Context.dataStore by preferencesDataStore("user_prefs")
+
+class UserPreferences(private val context: Context) {
+
+    companion object {
+        val USER_NAME = stringPreferencesKey("user_name")
+    }
+
+    val userName = context.dataStore.data.map { prefs ->
+        prefs[USER_NAME] ?: ""
+    }
+
+    suspend fun saveUserName(name: String) {
+        context.dataStore.edit { prefs ->
+            prefs[USER_NAME] = name
+        }
+    }
+}
